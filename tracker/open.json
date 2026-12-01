@@ -1,12 +1,1 @@
-[
- {
-  "batch_id": "batch_6b0e73f833d88190a48e441453ec3898",
-  "label": "OpenAI \u00b7 gpt-4.1-mini",
-  "model": "gpt-4.1-mini",
-  "provider": "openai",
-  "records": 200,
-  "slot_hour_utc": 7,
-  "submitted_ts": 1796109301.5900903,
-  "target": "openai-gpt-4.1-mini"
- }
-]
+[]
