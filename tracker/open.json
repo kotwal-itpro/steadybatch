@@ -1,1 +1,62 @@
-[]
+[
+ {
+  "batch_id": "batch_6b140c90e398819091ce908685af218c",
+  "label": "OpenAI \u00b7 gpt-4.1-mini",
+  "model": "gpt-4.1-mini",
+  "provider": "openai",
+  "records": 200,
+  "slot_hour_utc": 13,
+  "submitted_ts": 1796476046.6487024,
+  "target": "openai-gpt-4.1-mini"
+ },
+ {
+  "batch_id": "batches/slvtowv4hrcs6u5n0s17zj61p9x31svg96n4",
+  "label": "Gemini \u00b7 gemini-3.5-flash-lite",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "records": 200,
+  "slot_hour_utc": 13,
+  "submitted_ts": 1796476046.6487024,
+  "target": "gemini-gemini-3.5-flash-lite"
+ },
+ {
+  "batch_id": "msgbatch_014VBhWRBqkFtKQHrEmYjncd",
+  "label": "Anthropic \u00b7 claude-haiku-5-5 (thinking off)",
+  "model": "claude-haiku-5-5",
+  "provider": "anthropic",
+  "records": 200,
+  "slot_hour_utc": 13,
+  "submitted_ts": 1796476046.6487024,
+  "target": "anthropic-claude-haiku-5-5-nothink"
+ },
+ {
+  "batch_id": "batch_6b140c996654819093417be960b01b20",
+  "label": "OpenAI \u00b7 gpt-4.1-mini, 5,000 requests",
+  "model": "gpt-4.1-mini",
+  "provider": "openai",
+  "records": 5000,
+  "slot_hour_utc": 13,
+  "submitted_ts": 1796476046.6487024,
+  "target": "openai-gpt-4.1-mini-5k"
+ },
+ {
+  "batch_id": "batches/x46oqwl9n16h3syfzp70dpqwgtl70pv09bmg",
+  "label": "Gemini \u00b7 gemini-3.5-flash-lite, 5,000 requests",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "records": 5000,
+  "slot_hour_utc": 13,
+  "submitted_ts": 1796476046.6487024,
+  "target": "gemini-gemini-3.5-flash-lite-5k"
+ },
+ {
+  "batch_id": "msgbatch_01E2v3PHjJ9V4ydP6AqRxjDT",
+  "label": "Anthropic \u00b7 claude-haiku-5-5 (thinking off), 5,000 requests",
+  "model": "claude-haiku-5-5",
+  "provider": "anthropic",
+  "records": 5000,
+  "slot_hour_utc": 13,
+  "submitted_ts": 1796476046.6487024,
+  "target": "anthropic-claude-haiku-5-5-nothink-5k"
+ }
+]
