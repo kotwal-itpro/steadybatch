@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "batch_id": "batch_6b2cc40d6c4c81908213681d1a63b7cb",
+  "label": "OpenAI \u00b7 gpt-4.1-mini",
+  "model": "gpt-4.1-mini",
+  "provider": "openai",
+  "records": 200,
+  "slot_hour_utc": 7,
+  "submitted_ts": 1798095883.7306616,
+  "target": "openai-gpt-4.1-mini"
+ },
+ {
+  "batch_id": "batches/26qw5n00vs59tnjc7zg5zck6comz2y230nxu",
+  "label": "Gemini \u00b7 gemini-3.5-flash-lite",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "records": 200,
+  "slot_hour_utc": 7,
+  "submitted_ts": 1798095883.7306616,
+  "target": "gemini-gemini-3.5-flash-lite"
+ },
+ {
+  "batch_id": "msgbatch_01BoKUF6dco42Sn1coK6VMxQ",
+  "label": "Anthropic \u00b7 claude-haiku-5-5 (thinking off)",
+  "model": "claude-haiku-5-5",
+  "provider": "anthropic",
+  "records": 200,
+  "slot_hour_utc": 7,
+  "submitted_ts": 1798095883.7306616,
+  "target": "anthropic-claude-haiku-5-5-nothink"
+ }
+]
